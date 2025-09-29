@@ -1,0 +1,11 @@
+allprojects {
+    // 优先使用腾讯云公共 Maven 仓库，其次使用 Maven Central
+    repositories {
+        // 腾讯云 Maven 公共仓库（包含中央仓库与常见第三方）
+        maven {
+            url "https://mirrors.tencent.com/nexus/repository/maven-public"
+        }
+        // 兜底
+        mavenCentral()
+    }
+}
